@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingreso Vehículo SOAT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- tabla para organizar elementos y adjuntos -->
+    <table id="tabla_principal">
+        <tr>
+            <td>
+    <h2>Formulario Ingreso Vehículo SOAT (MOTO ó CARRO)</h2>
+    <form>    <!-- tabla para organizar los elentos del formulario -->  
+        <table id="tabla_formulario">
+            <tr>
+                <td><label for="">Placa:</label></td>
+                <td><input type="text" name="" class="grupo_ingreso" placeholder="Ingrese el número placa" required></td>
+            </tr>
+            <tr>
+                <td><label for="">Tipo de Vehículo:</label></td>
+                <td>
+                    Moto<input type="radio" name="tipo_vehiculo" value="moto" class="" required>
+                    Carro<input type="radio" name="tipo_vehiculo" value="carro" class="" required>                </td>
+                <tr>
+                    <td><label for="">Nombre del Propietario:</label></td>
+                    <td><input type="text" id="" name="" class="grupo_ingreso" placeholder="Ingrese el nombre del propietario" required></td>
+               </tr>
+               <td><label for="">Tipo de Documento</label></td>
+                <td>
+                    <select name="" id="" class="grupo_ingreso">
+                        <option value="">Seleccione</option>
+                        <option value="cc">Cedula Ciudadania</option>
+                        <option value="ce">Cedula Extrangeria</option>
+                        <option value="ppt">Permiso Protección Temporal</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="">Numero de Documento:</label></td>
+                <td><input type="number" id="" name="" class="grupo_ingreso" placeholder="Ingrese el número del documento" required></td>
+            </tr>
+            <tr>
+                <td><label for="">Fecha de Expedición:</label></td>
+                <td><input type="date" id="" name="" class="grupo_ingreso" required></td>
+            </tr>
+            <tr>
+                <td><label for="">Correo Electrónico:</label></td>
+                <td><input type="email" id="" name="" class="grupo_ingreso" placeholder="Ingrese el correo electrónico" required></td>
+            </tr>
+            <tr>
+                <td><label for="">Número de Celular:</label></td>
+                <td><input type="tel" id="" name="" class="grupo_ingreso" placeholder="Ingrese el número de celular" required></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                <label for="">Enviar Formulario</label>
+                <br><br>
+                <input type="submit" id="" name="" class="grupo_ingreso" placeholder="Ingrese el número de la póliza" required>
+                </td>
+            </tr>
+        </table>
+    </form>
+    </td>
+        <td> <!-- La tabla principal para organizar los documentos -->
+            <table id="tabla_adjuntos">
+                <tr>
+                    <td>
+                        <label for="cedula" class="grupo_img">Adjunta Documento De Identidad<br>
+                            <img src="imges/imgcedu.jpg" alt="imagen cedula identidad" width="100">
+                        </label>
+                    </td>   
+                        <input type="file" id="cedula" name="cedula" class="grupo_img" accept="image/*, .pdf" required>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="matricula" class="grupo_img">Adjunta Matricula Del Vehículo<br>
+                            <img src="imges/imgmatr.jpg" alt="imagen matricula vehiculo" width="100">
+                        </label>
+                    </td>   
+                        <input type="file" id="matricula" name="matricula" class="grupo_img" accept="image/*, .pdf" required>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="licencia" class="grupo_img">Adjunta Licencia De Conducción<br>
+                            <img src="imges/imglice.png" alt="imagen Licencia De Conducción" width="100">
+                        </label>
+                    </td>   
+                        <input type="file" id="licencia" name="licencia" class="grupo_img" accept="image/*, .pdf" required>
+                </tr>
+            </table>
+        </td>
+    </tr> 
+</table> 
+</body>
+</html>

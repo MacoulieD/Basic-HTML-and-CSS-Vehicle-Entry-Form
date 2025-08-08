@@ -1,0 +1,78 @@
+
+/* estilos generales del boady y tabla general*/
+body{  
+    font-family: Arial, sans-serif;
+    background-color: #fcfcff;
+    margin: 30px;
+    padding: 10px;
+    justify-content: center;
+    
+}
+/* tabla principal */
+#tabla_principal td{
+    
+    margin: 1px 15px 1px 15px;
+    border: 2px solid #000;
+    padding: 30px;
+    background-color: #e9e8f0;
+    width: 70%;
+    
+}
+/* estilos del título */
+h2{
+    padding: 1px;
+    text-align: center;
+    margin-top  : 1px;
+    color: #333;
+}
+/* estilos del formulario */
+#tabla_formulario {
+    border-radius: 5px;
+    margin-bottom: auto;
+    border-collapse: collapse;
+    
+}
+/* estilos de las celdas del formulario */
+#tabla_formulario td { 
+    border: 1px solid #000;
+    padding: 10px;
+}   
+/* estilos de los inputs del formulario */
+.grupo_ingreso {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid;
+    border-radius: 4px;
+}
+
+#tabla_adjuntos {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+    
+}
+/* estilos de las celdas de la tabla de adjuntos */
+#tabla_adjuntos td {
+
+    border: 1px solid #000;
+    padding: 7px;
+    text-align: center;
+    margin-bottom: 60px;
+    display: block;
+}
+/* oocultar inputs tipo file */
+input[type="file"] {
+    display: none;  
+}
+
+
+
+
+
+
+
+
+
+
+
